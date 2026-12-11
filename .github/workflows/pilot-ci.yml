@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   developer-tests:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'pilot/rev-001'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'pilot/rev-002'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -21,4 +21,4 @@ jobs:
         with:
           python-version: '3.11'
       - name: Run developer tests
-        run: python3 -m unittest -v tests.test_invoice_check
+        run: python3 -m unittest -v tests.test_invoice_check tests.test_csv_preflight

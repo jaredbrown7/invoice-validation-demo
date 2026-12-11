@@ -1,0 +1,1 @@
+{"rules":[{"field":"sku","type":"required"},{"field":"sku","type":"unique"},{"field":"price","type":"positive_decimal"},{"field":"status","type":"allowed_values","values":["active","retired"]}]}
