@@ -1,0 +1,5 @@
+{"row": 3, "field": "sku", "reason": "DUPLICATE_VALUE"}
+{"row": 3, "field": "price", "reason": "NONPOSITIVE_AMOUNT"}
+{"row": 3, "field": "status", "reason": "NOT_ALLOWED"}
+{"row": 4, "field": "sku", "reason": "MISSING_VALUE"}
+{"row": 4, "field": "price", "reason": "INVALID_AMOUNT"}
