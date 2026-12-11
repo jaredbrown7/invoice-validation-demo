@@ -1,0 +1,4 @@
+invoice_id,customer,amount
+INV-1,Beryl,10
+INV-1, ,-0
+,Quartz,1e2

@@ -1,0 +1,5 @@
+{"row": 3, "field": "customer", "reason": "MISSING_VALUE"}
+{"row": 3, "field": "invoice_id", "reason": "DUPLICATE_ID"}
+{"row": 3, "field": "amount", "reason": "NONPOSITIVE_AMOUNT"}
+{"row": 4, "field": "invoice_id", "reason": "MISSING_VALUE"}
+{"row": 4, "field": "amount", "reason": "INVALID_AMOUNT"}
